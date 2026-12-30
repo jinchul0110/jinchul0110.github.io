@@ -529,9 +529,7 @@ body {
       var ok = tokens.every(function (t) {
         var m = t.match(/^(\d+)(번|탄)?$/);
         if (m) {
-          var n = parseInt(m[1], 10);
-          if (n === d.num) return true;
-          return d.text.indexOf(t) !== -1;
+          return parseInt(m[1], 10) === d.num;
         }
         return d.text.indexOf(t) !== -1;
       });
