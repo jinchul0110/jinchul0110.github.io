@@ -286,7 +286,7 @@ body {
   <section class="search" aria-label="상품 검색">
     <div class="search-row">
       <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">번호나 상품명 검색</label>
-      <input id="q" class="search-input" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="번호·상품명 검색 (예: 12, 핸드크림)">
+      <input id="q" class="search-input" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="번호·상품명 검색 (예: 12, 토닥이)">
       <button id="clear" class="clear-btn" type="button">지우기</button>
     </div>
     <p id="count" class="count" aria-live="polite">전체 20개 · 20탄(최신) → 1탄</p>
@@ -517,7 +517,8 @@ body {
   var data = cards.map(function (el) {
     var num = parseInt(el.getAttribute('data-num'), 10);
     var text = (el.textContent || '').toLowerCase();
-    return { el: el, num: num, text: text, tag: num + '탄' };
+    var compact = text.replace(/\s+/g, '');
+    return { el: el, num: num, text: text, compact: compact, tag: num + '탄' };
   });
 
   function apply() {
@@ -531,7 +532,7 @@ body {
         if (m) {
           return parseInt(m[1], 10) === d.num;
         }
-        return d.text.indexOf(t) !== -1;
+        return d.text.indexOf(t) !== -1 || d.compact.indexOf(t.replace(/\s+/g, '')) !== -1;
       });
       d.el.classList.toggle('hide', !ok);
       if (ok) shown++;
