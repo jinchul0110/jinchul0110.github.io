@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>포근한아재놀이터 · 영상 속 꿀템 모음</title>
+<meta name="description" content="포근한아재놀이터 쇼츠에서 소개한 쿠팡 꿀템을 20번~1번 번호순으로 모았습니다. 번호를 검색하거나 버튼을 눌러 쿠팡 상품 페이지로 바로 이동하세요.">
+<link rel="canonical" href="https://jinchul0110.github.io/">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="포근한아재놀이터">
+<meta property="og:title" content="포근한아재놀이터 · 영상 속 꿀템 모음">
+<meta property="og:description" content="쇼츠에서 소개한 쿠팡 꿀템을 번호별로 모았습니다. 번호를 찾아 쿠팡에서 바로 확인하세요.">
+<meta property="og:url" content="https://jinchul0110.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="포근한아재놀이터 · 영상 속 꿀템 모음">
+<meta name="twitter:description" content="쇼츠에서 소개한 쿠팡 꿀템을 번호별로 모았습니다. 번호를 찾아 쿠팡에서 바로 확인하세요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E11D48'/%3E%3Cpath d='M18 24h28l-3 22H21z' fill='%23fff'/%3E%3Cpath d='M24 24c0-6 4-9 8-9s8 3 8 9' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F3F4F6;
+  --text: #111214;
+  --quiet: #6B7078;
+  --faint: #9AA0A8;
+  --key: #111214;
+  --on-key: #FFFFFF;
+  --accent: #E11D48;
+  --badge-bg: #EEF2FF;
+  --badge-fg: #3730A3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgb(255 255 255 / .07);
+    --text: #F4F5F7;
+    --quiet: #B6BAC4;
+    --faint: #7E8490;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --accent: #FB7185;
+    --badge-bg: rgb(99 102 241 / .2);
+    --badge-fg: #C7D2FE;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font-family: Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-variant-numeric: tabular-nums;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+}
+.wrap {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px 16px calc(32px + env(safe-area-inset-bottom));
+}
+.header {
+  padding: 6px 4px 14px;
+}
+.title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--quiet);
+  line-height: 1.45;
+}
+.notice {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  font-size: 12.5px;
+  color: var(--quiet);
+  line-height: 1.45;
+}
+.search {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--ground);
+  padding: 6px 0 10px;
+}
+.search-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  outline: none;
+  box-shadow: 0 0 0 1.5px transparent inset;
+}
+.search-input::placeholder { color: var(--faint); }
+.search-input:focus { box-shadow: 0 0 0 1.5px var(--accent) inset; }
+.clear-btn {
+  height: 46px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--fill);
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: none;
+}
+.clear-btn.show { display: block; }
+.count {
+  margin: 8px 2px 0;
+  font-size: 12.5px;
+  color: var(--quiet);
+}
+.quick {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 2px 0 2px;
+  margin: 4px -16px 0;
+  padding-left: 16px;
+  padding-right: 16px;
+  scrollbar-width: none;
+}
+.quick::-webkit-scrollbar { display: none; }
+.quick-label {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: var(--faint);
+  align-self: center;
+  margin-right: 2px;
+}
+.chip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.chip:active { opacity: .7; }
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+}
+.item {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-margin-top: 120px;
+}
+.item.hide { display: none; }
+.item:target { box-shadow: 0 0 0 2px var(--accent) inset; }
+.item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ep-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--fill);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+}
+.ep-tag.latest {
+  background: var(--badge-bg);
+  color: var(--badge-fg);
+}
+.price {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+}
+.item-name {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.item-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--quiet);
+  line-height: 1.45;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: var(--key);
+  color: var(--on-key);
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  transition: transform 120ms ease-out, opacity 120ms ease-out;
+}
+.btn:active {
+  transform: scale(.97);
+  opacity: .9;
+}
+.empty {
+  display: none;
+  background: var(--card);
+  border-radius: 20px;
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--quiet);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.empty.show { display: block; }
+.footer {
+  margin-top: 20px;
+  padding: 0 4px;
+  font-size: 12px;
+  color: var(--faint);
+  line-height: 1.5;
+  text-align: center;
+}
+.footer .fair {
+  color: var(--quiet);
+  margin: 0 0 6px;
+}
+.footer p { margin: 0; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="header">
+    <h1 class="title">영상 속 꿀템 모음</h1>
+    <p class="subtitle">포근한아재놀이터 쇼츠에서 소개한 상품을 번호별로 모았습니다. 번호를 검색하거나 카드의 버튼을 누르면 쿠팡 상품 페이지로 이동합니다.</p>
+  </header>
+
+  <div class="notice">
+    ※ 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+  </div>
+
+  <section class="search" aria-label="상품 검색">
+    <div class="search-row">
+      <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">번호나 상품명 검색</label>
+      <input id="q" class="search-input" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="번호·상품명 검색 (예: 12, 핸드크림)">
+      <button id="clear" class="clear-btn" type="button">지우기</button>
+    </div>
+    <p id="count" class="count" aria-live="polite">전체 20개 · 20탄(최신) → 1탄</p>
+    <nav class="quick" aria-label="번호 빠른 이동">
+      <span class="quick-label">번호</span>
+      <a class="chip" href="#item-20">20</a><a class="chip" href="#item-19">19</a><a class="chip" href="#item-18">18</a><a class="chip" href="#item-17">17</a><a class="chip" href="#item-16">16</a><a class="chip" href="#item-15">15</a><a class="chip" href="#item-14">14</a><a class="chip" href="#item-13">13</a><a class="chip" href="#item-12">12</a><a class="chip" href="#item-11">11</a><a class="chip" href="#item-10">10</a><a class="chip" href="#item-9">9</a><a class="chip" href="#item-8">8</a><a class="chip" href="#item-7">7</a><a class="chip" href="#item-6">6</a><a class="chip" href="#item-5">5</a><a class="chip" href="#item-4">4</a><a class="chip" href="#item-3">3</a><a class="chip" href="#item-2">2</a><a class="chip" href="#item-1">1</a>
+    </nav>
+  </section>
+
+  <section class="list" id="list" aria-label="추천 상품 목록">
+    <article class="item" id="item-20" data-num="20">
+      <div class="item-top">
+        <span class="ep-tag latest">20탄 · 최신</span>
+        <span class="price">65,070원 (11/16 기준 · 무료배송)</span>
+      </div>
+      <h2 class="item-name">미스로즈(MISS ROSE) 82색 메이크업 세트</h2>
+      <p class="item-desc">블러셔 · 립스틱 · 하이글로스 · 파우더 트레이 · 거울 포함 올인원 컬러 팔레트 · 실제 가격·구성은 변동될 수 있습니다</p>
+      <a class="btn" href="https://link.coupang.com/a/jTbs5ODaVM" target="_blank" rel="noopener noreferrer" aria-label="20번 미스로즈(MISS ROSE) 82색 메이크업 세트 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-19" data-num="19">
+      <div class="item-top">
+        <span class="ep-tag">19탄</span>
+        <span class="price">10,940원 (12/29 기준 · 로켓배송)</span>
+      </div>
+      <h2 class="item-name">뉴트리디데이 프리미엄 루테인 골드 350mg, 90정, 1개</h2>
+      <p class="item-desc">90일분(하루 약 122원꼴) · 루테인(마리골드꽃추출물) 20mg(식약처 일일섭취량 최대) + 비타민A·E·베타카로틴 · 건강기능식품(질병 예방·치료 의약품 아님)</p>
+      <a class="btn" href="https://link.coupang.com/a/jRHDW1gydg" target="_blank" rel="noopener noreferrer" aria-label="19번 뉴트리디데이 프리미엄 루테인 골드 350mg, 90정, 1개 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-18" data-num="18">
+      <div class="item-top">
+        <span class="ep-tag">18탄</span>
+        <span class="price">35,900원 (12/28 기준)</span>
+      </div>
+      <h2 class="item-name">일본 전국 호환 이코카(ICOCA) 2,000엔 패키지</h2>
+      <p class="item-desc">보증금 500엔 + 충전금 1,500엔 + 스트랩 + 3BEAN 파우치 · 철도·버스·편의점·자판기 1초 터치 · 반환 시 보증금 환급(잔액 환불 수수료 220엔) · 할인 패스 아님</p>
+      <a class="btn" href="https://link.coupang.com/a/jQxtJpZsJg" target="_blank" rel="noopener noreferrer" aria-label="18번 일본 전국 호환 이코카(ICOCA) 2,000엔 패키지 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-17" data-num="17">
+      <div class="item-top">
+        <span class="ep-tag">17탄</span>
+        <span class="price">139,700원 · 47일 최저</span>
+      </div>
+      <h2 class="item-name">로지텍 MX MASTER 4 무선 마우스 (그래파이트 · 910-007567)</h2>
+      <p class="item-desc">정가 179,000원(39,300원↓) · 저소음 클릭 · MagSpeed 1초 1,000줄 · 엄지 가로 휠 · 햅틱 피드백 · 8K DPI</p>
+      <a class="btn" href="https://link.coupang.com/a/jOGTvGIuPY" target="_blank" rel="noopener noreferrer" aria-label="17번 로지텍 MX MASTER 4 무선 마우스 (그래파이트 · 910-007567) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-16" data-num="16">
+      <div class="item-top">
+        <span class="ep-tag">16탄</span>
+        <span class="price">279,300원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">케어팟 큐브 저온 가열식 가습기 (X55V, 화이트)</h2>
+      <p class="item-desc">포스코 304 풀스테인리스 4.2L 통세척 · 50°C 저온가열 · 99.9% 자동살균 · 스마트 앱 제어 · 차일드락</p>
+      <a class="btn" href="https://link.coupang.com/a/jNxOogvHHg" target="_blank" rel="noopener noreferrer" aria-label="16번 케어팟 큐브 저온 가열식 가습기 (X55V, 화이트) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-15" data-num="15">
+      <div class="item-top">
+        <span class="ep-tag">15탄</span>
+        <span class="price">34,990원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">홈플래닛 PTC 타워 리모컨 온풍기 (DQ2133R, 화이트)</h2>
+      <p class="item-desc">평소 39,990원(5,000원↓) · 최근 30일 최저 · ★4.5(리뷰 7,328) · 리모컨 4버튼(전원·강약·회전·타이머)</p>
+      <a class="btn" href="https://link.coupang.com/a/jLpjWcyrgO" target="_blank" rel="noopener noreferrer" aria-label="15번 홈플래닛 PTC 타워 리모컨 온풍기 (DQ2133R, 화이트) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-14" data-num="14">
+      <div class="item-top">
+        <span class="ep-tag">14탄</span>
+        <span class="price">5,900원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">다하다 호박팥차 1.5g × 40개입 (1개)</h2>
+      <p class="item-desc">국산 100%(늙은호박 70% · 팥 30%) · 1티백당 약 148원 · ★5.0(리뷰 4.3만+) · 야식 다음 날 가벼운 아침 루틴</p>
+      <a class="btn" href="https://link.coupang.com/a/jKZBu4N3iS" target="_blank" rel="noopener noreferrer" aria-label="14번 다하다 호박팥차 1.5g × 40개입 (1개) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-13" data-num="13">
+      <div class="item-top">
+        <span class="ep-tag">13탄</span>
+        <span class="price">7,440원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">카밀 핸드 앤 네일 크림 클래식 100ml × 3개</h2>
+      <p class="item-desc">독일 정품 · 1개당 약 2,480원 · 뷰티 인기 48위 · 취조실 지문 대조 반전템</p>
+      <a class="btn" href="https://link.coupang.com/a/jJSeYFMaE8" target="_blank" rel="noopener noreferrer" aria-label="13번 카밀 핸드 앤 네일 크림 클래식 100ml × 3개 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-12" data-num="12">
+      <div class="item-top">
+        <span class="ep-tag">12탄</span>
+        <span class="price">39,490원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">토닥토닥 아기 토닥이 인형 (핑크 토끼)</h2>
+      <p class="item-desc">천연 팥 온열 · 동요 52곡 · 노란 리모컨 3가지 모드 · 육아 지친 부부 공감템</p>
+      <a class="btn" href="https://link.coupang.com/a/jJd2F1Oe0O" target="_blank" rel="noopener noreferrer" aria-label="12번 토닥토닥 아기 토닥이 인형 (핑크 토끼) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-11" data-num="11">
+      <div class="item-top">
+        <span class="ep-tag">11탄</span>
+        <span class="price">10,200원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">더페이스샵 잉크래스팅 파운데이션 슬림핏 EX 30ml</h2>
+      <p class="item-desc">정가 21,000원(51%↓) · 리뷰 1.3만+ · 처녀귀신도 줄 서서 받는 밀착 파데</p>
+      <a class="btn" href="https://link.coupang.com/a/jIsEscPKwe" target="_blank" rel="noopener noreferrer" aria-label="11번 더페이스샵 잉크래스팅 파운데이션 슬림핏 EX 30ml 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-10" data-num="10">
+      <div class="item-top">
+        <span class="ep-tag">10탄</span>
+        <span class="price">5,690원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">코멧 펫 고양이 쇼파 스크래쳐 (타원형, 1개)</h2>
+      <p class="item-desc">원목 무늬 테두리 골판지 · 리뷰 2.7만+ · 주인 지키는 아기 태비냥의 힐링 스크래쳐</p>
+      <a class="btn" href="https://link.coupang.com/a/jHATGsSHoy" target="_blank" rel="noopener noreferrer" aria-label="10번 코멧 펫 고양이 쇼파 스크래쳐 (타원형, 1개) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-9" data-num="9">
+      <div class="item-top">
+        <span class="ep-tag">9탄</span>
+        <span class="price">40매 구성 · 링크 확인</span>
+      </div>
+      <h2 class="item-name">리엑셀 달팽이 콜라겐 마스크팩 시트 40매</h2>
+      <p class="item-desc">골드(주름기능성) 20매 + 실버(미백기능성) 20매 · 빗속 멜로 코믹 반전템</p>
+      <a class="btn" href="https://link.coupang.com/a/jGNSsDvKai" target="_blank" rel="noopener noreferrer" aria-label="9번 리엑셀 달팽이 콜라겐 마스크팩 시트 40매 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-8" data-num="8">
+      <div class="item-top">
+        <span class="ep-tag">8탄</span>
+        <span class="price">2·3·5개 옵션 · 링크 확인</span>
+      </div>
+      <h2 class="item-name">영진팜 임펙트킬 말벌퇴치 스프레이 500mL</h2>
+      <p class="item-desc">제트파워 아이브이티 에어졸 · 강력한 직사 분사 · 말벌/각종 해충 퇴치</p>
+      <a class="btn" href="https://link.coupang.com/a/jFOBYhg63g" target="_blank" rel="noopener noreferrer" aria-label="8번 영진팜 임펙트킬 말벌퇴치 스프레이 500mL 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-7" data-num="7">
+      <div class="item-top">
+        <span class="ep-tag">7탄</span>
+        <span class="price">9,000원 (43% 할인) · 로켓배송</span>
+      </div>
+      <h2 class="item-name">필립스아벤트 울트라 소프트 노리개 젖꼭지 2p</h2>
+      <p class="item-desc">0~6개월 · 그린 + 오렌지 1세트 · 보호캡 포함 · 상품평 20,480개 · 최강 베이비 평화템</p>
+      <a class="btn" href="https://link.coupang.com/a/jEAbnidrxI" target="_blank" rel="noopener noreferrer" aria-label="7번 필립스아벤트 울트라 소프트 노리개 젖꼭지 2p 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-6" data-num="6">
+      <div class="item-top">
+        <span class="ep-tag">6탄</span>
+        <span class="price">17,800원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">슈퍼카미트 방수 방한부츠 (블랙)</h2>
+      <p class="item-desc">뽀글이 털 안감 · 생활 방수 · 미끄럼 방지 밑창 · 리뷰 15,000+ · 길고양이도 반한 한파 필수템</p>
+      <a class="btn" href="https://link.coupang.com/a/jDnzZ6ouzs" target="_blank" rel="noopener noreferrer" aria-label="6번 슈퍼카미트 방수 방한부츠 (블랙) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-5" data-num="5">
+      <div class="item-top">
+        <span class="ep-tag">5탄</span>
+        <span class="price">14,060원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">밀스턴 초강력 외풍차단 창문 방풍비닐</h2>
+      <p class="item-desc">1.8m × 1.8m · 1개 · 벨크로(찍찍이) 포함 · 겨울 베란다 칼바람 차단</p>
+      <a class="btn" href="https://link.coupang.com/a/jCS92LkcwK" target="_blank" rel="noopener noreferrer" aria-label="5번 밀스턴 초강력 외풍차단 창문 방풍비닐 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-4" data-num="4">
+      <div class="item-top">
+        <span class="ep-tag">4탄</span>
+        <span class="price">8,900원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">클리나 원터치 텀블러 (350ml)</h2>
+      <p class="item-desc">보온보냉 · 올리브 컬러 · 새벽 3시 보청기 반전 썰 속 그 텀블러</p>
+      <a class="btn" href="https://link.coupang.com/a/jCGYRfmGAK" target="_blank" rel="noopener noreferrer" aria-label="4번 클리나 원터치 텀블러 (350ml) 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-3" data-num="3">
+      <div class="item-top">
+        <span class="ep-tag">3탄</span>
+        <span class="price">로켓배송</span>
+      </div>
+      <h2 class="item-name">아디다스 런닝화</h2>
+      <p class="item-desc">가볍고 쿠션 좋은 데일리 런닝화 · 밤길 전력질주 반전 썰</p>
+      <a class="btn" href="https://link.coupang.com/a/jzfguQrcMS" target="_blank" rel="noopener noreferrer" aria-label="3번 아디다스 런닝화 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-2" data-num="2">
+      <div class="item-top">
+        <span class="ep-tag">2탄</span>
+        <span class="price">8,190원 · 로켓배송</span>
+      </div>
+      <h2 class="item-name">다감컴퍼니 여행용 압축 파우치 7종 세트</h2>
+      <p class="item-desc">롱패딩 부피 반토막 · 겨울 여행 캐리어 정리 필수템</p>
+      <a class="btn" href="https://link.coupang.com/a/jxOsrkl33Q" target="_blank" rel="noopener noreferrer" aria-label="2번 다감컴퍼니 여행용 압축 파우치 7종 세트 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+
+    <article class="item" id="item-1" data-num="1">
+      <div class="item-top">
+        <span class="ep-tag">1탄</span>
+        <span class="price">겨울 필수템</span>
+      </div>
+      <h2 class="item-name">대용량 겨울 핫팩</h2>
+      <p class="item-desc">출근길·외출 필수 보온템 · 엘리베이터 거울 썰</p>
+      <a class="btn" href="https://link.coupang.com/a/jxOJnmeJOe" target="_blank" rel="noopener noreferrer" aria-label="1번 대용량 겨울 핫팩 쿠팡에서 상품 보기">쿠팡에서 상품 보기</a>
+    </article>
+  </section>
+
+  <div class="empty" id="empty">찾는 번호가 없어요. 번호는 1번부터 20번까지 있어요.</div>
+
+  <footer class="footer">
+    <p class="fair">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p>가격과 재고는 쿠팡 실시간 판매 조건에 따라 달라질 수 있습니다.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var input = document.getElementById('q');
+  var clearBtn = document.getElementById('clear');
+  var countEl = document.getElementById('count');
+  var emptyEl = document.getElementById('empty');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.item'));
+  var total = cards.length;
+
+  var data = cards.map(function (el) {
+    var num = parseInt(el.getAttribute('data-num'), 10);
+    var text = (el.textContent || '').toLowerCase();
+    return { el: el, num: num, text: text, tag: num + '탄' };
+  });
+
+  function apply() {
+    var raw = (input.value || '').trim().toLowerCase();
+    var tokens = raw.split(/\s+/).filter(Boolean);
+    var shown = 0;
+
+    data.forEach(function (d) {
+      var ok = tokens.every(function (t) {
+        var m = t.match(/^(\d+)(번|탄)?$/);
+        if (m) {
+          var n = parseInt(m[1], 10);
+          if (n === d.num) return true;
+          return d.text.indexOf(t) !== -1;
+        }
+        return d.text.indexOf(t) !== -1;
+      });
+      d.el.classList.toggle('hide', !ok);
+      if (ok) shown++;
+    });
+
+    clearBtn.classList.toggle('show', raw.length > 0);
+    if (raw.length === 0) {
+      countEl.textContent = '전체 ' + total + '개 · 20탄(최신) → 1탄';
+      emptyEl.classList.remove('show');
+    } else {
+      countEl.textContent = '검색 결과 ' + shown + '개 / 전체 ' + total + '개';
+      emptyEl.classList.toggle('show', shown === 0);
+    }
+  }
+
+  input.addEventListener('input', apply);
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      var first = data.filter(function (d) { return !d.el.classList.contains('hide'); })[0];
+      if (first) first.el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  clearBtn.addEventListener('click', function () {
+    input.value = '';
+    apply();
+    input.focus();
+  });
+
+  // clear a numeric search automatically after jumping via the quick number chips
+  document.querySelectorAll('.chip').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      if (input.value.trim() !== '') {
+        input.value = '';
+        apply();
+      }
+    });
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
