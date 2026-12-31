@@ -1,12 +1,21 @@
 [
   {
+    "num": 22,
+    "tag": "22탄 · 최신",
+    "price": "74,800원 (12/31 기준 · 200ml × 24개)",
+    "name": "메디푸드 모노웰 펩토 장질환자용 균형영양식, 200ml × 24개",
+    "desc": "100% 가수분해유청단백 9g · 오메가-3 지방산 30mg(EPA+DHA) · 편안한 소화 및 흡수를 위한 균형영양설계 · 팩당 200kcal · 최신 가격·재고는 변동될 수 있습니다",
+    "href": "https://link.coupang.com/a/jVF6PwAsIm",
+    "latest": true
+  },
+  {
     "num": 21,
-    "tag": "21탄 · 최신",
+    "tag": "21탄",
     "price": "쿠팡에서 최신 가격 확인",
     "name": "간편하게 시트 고정하는 매트리스 클립, 화이트White, 4개",
     "desc": "매트리스 모서리에 간편하게 끼워 침대 시트·커버가 밀리거나 말리지 않도록 잡아주는 클립 · 화이트 4개입",
     "href": "https://link.coupang.com/a/jVnHfVWwPQ",
-    "latest": true
+    "latest": false
   },
   {
     "num": 20,
